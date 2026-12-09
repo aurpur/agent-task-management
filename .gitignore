@@ -1,0 +1,14 @@
+# Real MCP client configs may reference local paths — never commit them.
+# Only the sanitized examples under examples/mcp-config/ belong in the repo.
+.mcp.json
+mcp.json
+config.toml
+
+# Secrets and environment
+.env
+*.local.json
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
