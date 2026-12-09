@@ -1,0 +1,1 @@
+{"mcpServers":{"taskboard":{"args":["serve"],"command":"taskboard-mcp","env":{"TASKBOARD_API_TOKEN":"${TASKBOARD_API_TOKEN}"}}}}
