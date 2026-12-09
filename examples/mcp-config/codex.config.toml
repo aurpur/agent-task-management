@@ -1,0 +1,8 @@
+# Example Codex configuration for a fictional MCP task server named "taskboard".
+# The token is read from the TASKBOARD_API_TOKEN environment variable
+# (backed by your OS keychain / secret manager). Never paste a real token here.
+
+[mcp_servers.taskboard]
+command = "taskboard-mcp"
+args = ["serve"]
+env_vars = ["TASKBOARD_API_TOKEN"]
