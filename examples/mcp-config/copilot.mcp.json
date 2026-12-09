@@ -1,0 +1,1 @@
+{"inputs":[{"description":"Taskboard API token (stored masked by the IDE, never in this file)","id":"taskboard-token","password":true,"type":"promptString"}],"servers":{"taskboard":{"args":["serve"],"command":"taskboard-mcp","env":{"TASKBOARD_API_TOKEN":"${input:taskboard-token}"},"type":"stdio"}}}
